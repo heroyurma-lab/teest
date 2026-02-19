@@ -75,20 +75,20 @@
           <div class="fashion_technology_area">
             <div class="fashion">
               <div class="single_post_content">
-                <h2><span>Jahon yangiliklari</span></h2>
+                <h2><span>Photography</span></h2>
                 <ul class="business_catgnav wow fadeInDown">
                   <li>
-                    <figure class="bsbig_fig"> <a href="{% url 'news_detail' last_jahon_new.id %}" class="featured_img"> <img alt="" src="{{ last_jahon_new.img.url }}"> <span class="overlay"></span> </a>
-                      <figcaption> <a href="pages/single_page.html">{{ last_jahon_new.title|truncatewords:5 }}</a> </figcaption>
-                      <p>{{ last_jahon_new.body|truncatewords:22 }}</p>
+                    <figure class="bsbig_fig"> <a href="{% static 'images/featured_img1.jpg' %}" class="featured_img"> <img alt="" src="images/photograph_img2.jpg"> <span class="overlay"></span> </a>
+                      <figcaption> <a href="pages/single_page.html">Proin rhoncus consequat nisl eu ornare mauris</a> </figcaption>
+                      <p>Nunc tincidunt, elit non cursus euismod, lacus augue ornare metus, egestas imperdiet nulla nisl quis mauris. Suspendisse a phare...</p>
                     </figure>
                   </li>
                 </ul>
                 <ul class="spost_nav">
                 {% for jahon_new in jahon_news %}
                   <li>
-                    <div class="media wow fadeInDown"> <a href="{% url 'news_detail' jahon_new.id %}" class="media-left"> <img alt="" src="{{ jahon_new.img.url }}"> </a>
-                      <div class="media-body"> <a href="{% url 'news_detail' jahon_new.id %}" class="catg_title">{{ jahon_new.title}}</a> </div>
+                    <div class="media wow fadeInDown"> <a href=# class="media-left"> <img alt="" src="{{ jahon_new.img.url }}"> </a>
+                      <div class="media-body"> <a href=# class="catg_title">Aliquam malesuada diam eget turpis varius</a> </div>
                     </div>
                   </li>
                 {% endfor %}
@@ -109,8 +109,8 @@
                 <ul class="spost_nav">
                 {% for texno in texno_news %}
                   <li>
-                    <div class="media wow fadeInDown"> <a href="{% url 'news_detail' texno.id %}" class="media-left"> <img alt="" src="{{ texno.img.url }}"> </a>
-                      <div class="media-body"> <a href="{% url 'news_detail' texno.id %}" class="catg_title">{{ texno.title}}</a> </div>
+                    <div class="media wow fadeInDown"> <a href="{% url 'news_detail' texno.id %}" class="media-left"> <img alt="" src="images/photograph_img3.jpg"> </a>
+                      <div class="media-body"> <a href="{% url 'news_detail' texno.id %}" class="catg_title">Aliquam malesuada diam eget turpis varius</a> </div>
                     </div>
                   </li>
                 {% endfor %}
